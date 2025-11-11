@@ -39,10 +39,10 @@ Below is a quick reference table for all the problems included in the contest.
 | **O** | Matching | ✅ Solved | DP with Bitmasking |
 | **P** | Independent Set | ✅ Solved | Tree DP |
 | **Q** | Flowers | ✅ Solved | DP with Segment Tree |
-| **R** | Walk | ❌ To Do | DP with Matrix Exponentiation |
+| **R** | Walk | ✅ Solved | DP with Matrix Exponentiation |
 | **S** | Digit Sum | ✅ Solved | Digit DP |
-| **T** | Permutation | ❌ To Do | Combinatorial DP |
-| **U** | Grouping | ❌ To Do | DP with Bitmasking |
+| **T** | Permutation | ✅ Solved | Combinatorial DP |
+| **U** | Grouping | ✅ Solved | DP with Bitmasking |
 | **V** | Subtree | ❌ To Do | Tree DP |
 | **W** | Intervals | ❌ To Do | DP with Segment Tree |
 | **X** | Tower | ❌ To Do | Standard DP |
