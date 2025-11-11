@@ -51,16 +51,6 @@ Below is a quick reference table for all the problems included in the contest.
 
 ---
 
-## 💡 Key Takeaways (Learning Log)
-
-This section will be updated with important concepts, tricks, or insights gained from solving the problems.
-
-* **Memoization vs. Tabulation:** For problems A, B, and C, I used **Memoization** (Top-Down DP) initially and then converted to **Tabulation** (Bottom-Up DP).
-* **Knapsack Variations:** Problems D and E clearly illustrate how to choose the DP state based on the constraints (optimize by weight vs. optimize by value).
-* **Optimal Substructure:** The principle that an optimal solution for a problem can be constructed from optimal solutions of its subproblems is central to every solution here.
-
----
-
 ## 🤝 Contribution
 
 This is a personal learning repository, but suggestions for improvements in clarity or efficiency are welcome via issue reports.
